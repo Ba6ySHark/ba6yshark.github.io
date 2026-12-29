@@ -79,10 +79,11 @@
         }).observe(document.getElementById('home'));
     }
 
-    // -- On phones, jobs after the first start with one highlight (style.css hides the rest) --
-    jobs.slice(1).forEach(job => {
-        const title = job.querySelector('h3').textContent;
+    // -- On phones, jobs start with one highlight (style.css hides the rest) unless marked data-open --
+    jobs.forEach(job => {
         const extra = job.querySelectorAll('article > ul > li').length - 1;
+        if (extra < 1 || 'open' in job.dataset) return;
+        const title = job.querySelector('h3').textContent;
         const button = document.createElement('button');
         button.type = 'button';
         button.className = 'job-more';
