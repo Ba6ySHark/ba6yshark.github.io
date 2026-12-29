@@ -3,376 +3,256 @@
 
 <head>
     <meta charset="UTF-8">
-
-    <!-- Mobile meta -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Stepan's Personal Website</title>
-    <meta name="description" content="">
+    <title>Stepan Susorov | Full-stack Developer</title>
+    <meta name="description" content="Stepan Susorov is a full-stack developer in Calgary. Former Software Development Engineer Intern at Amazon Web Services, with research and teaching experience.">
     <meta name="author" content="Stepan Susorov">
+    <meta name="theme-color" content="#0a1119">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Stepan Susorov | Full-stack Developer">
+    <meta property="og:description" content="Experience, projects and contact details.">
+    <meta property="og:url" content="https://ba6yshark.github.io/">
 
-    <!-- Style -->
+    <link rel="icon" type="image/png" href="/icons/portfolio-logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600&display=swap">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
 </head>
 
 <body>
-    <!-- Parallax Background -->
-    <div id="parallax-background"></div>
-    
-    <!-- Header starts here -->
-    <header>
+    <a class="skip-link" href="#about">Skip to content</a>
+
+    <!-- Photo behind the page: pans from the peaks to their reflection as you scroll -->
+    <div id="backdrop" aria-hidden="true">
+        <div id="backdrop-photo"></div>
+        <div id="backdrop-shade"></div>
+    </div>
+
+    <header class="glass" id="site-header">
         <a href="#contact" id="hire">hireMe()</a>
-        <button class="mobile-nav-toggle" id="menu-btn" aria-controls="nav-id" aria-expanded="false"><span class="sr-only">Menu</span></button>
-        <!-- Navigation Bar-->
-        <nav id="nav-bar">
-            <ul class="nav" id="nav-id" data-visible="false">
-                <li class="current-page"><a href="#home">Home</a></li>
+        <button id="menu-btn" type="button" aria-controls="nav-list" aria-expanded="false">Menu</button>
+        <nav aria-label="Main">
+            <ul id="nav-list">
+                <li><a href="#home">Home</a></li>
                 <li><a href="#about">Background</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
-    </header> <!-- Header ends here -->
+    </header>
 
-    <!-- a. Section with particles (Home) starts here -->
-    <section id="home">
-        <div class="greeting-page" id="particles-js">
-            <div id="home-div">
-                <p>
-                    <h3>Hello world, I'm</h3>
-                    <h1>Stepan Susorov</h1>
-                    <h2>Full-stack Developer</h2>
-                </p>
-                <ul>
-                    <li><a href="https://github.com/Ba6ySHark"><img src="/icons/github.svg"></a></li>
-                    <li><a href="https://www.linkedin.com/in/stepan-susorov/"><img src="/icons/linkedin.svg"></a></li>
-                    <li><a href="mailto:stepan.susorov@gmail.com"><img src="/icons/gmail.svg"></a></li>
-                </ul>
+    <main>
+        <!-- Home -->
+        <section id="home">
+            <div id="particles-js" aria-hidden="true"></div>
+            <div class="wrap hero">
+                <p class="hero-hello">Hello world, I'm</p>
+                <h1>Stepan <span>Susorov</span></h1>
+                <p class="hero-role"><span>Full-stack Developer</span></p>
+                <p class="hero-intro">I build web applications, and I've worked on encryption for container storage at Amazon Web Services.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#contact">Get in touch</a>
+                    <a class="button glass" href="#projects">See projects</a>
+                    <ul class="socials">
+                        <li><a class="glass" href="https://github.com/Ba6ySHark" aria-label="GitHub"><img src="/icons/github.svg" alt=""></a></li>
+                        <li><a class="glass" href="https://www.linkedin.com/in/stepan-susorov/" aria-label="LinkedIn"><img src="/icons/linkedin.svg" alt=""></a></li>
+                        <li><a class="glass" href="mailto:stepan.susorov@gmail.com" aria-label="Email"><img src="/icons/gmail.svg" alt=""></a></li>
+                    </ul>
+                </div>
             </div>
-        </div>
-    </section> <!-- Section with particles (Home) ends here-->
+        </section>
 
-    <!-- b. About section begins here -->
-    <section id="about">
-        <div id="about-header">Background</div>
-        <div id="info-grid">
-            <!-- About me block begins here -->
-            <div id="description" class="grid-card" data-aos="zoom-in">
-                <h2>About Me</h2>
-                <div id="description-content">
-                    <h1>Let me introduce myself.</h1>
-                    <p>
-                        I am a Computer Science student at the University of Calgary with experience in software development, 
-                        research, and teaching. I've worked as a Software Development Engineer Intern at Amazon Web Services, 
-                        taught coding at Code Ninjas, and conducted research at the University of Calgary. I enjoy building 
-                        web applications and working with modern technologies.
-                    </p>
-                </div>
-            </div> <!-- About me block ends here -->
-            <!-- Profile block starts here -->
-            <div id="profile" class="grid-card" data-aos="zoom-in">
-                <h1>Profile</h1>
-                <p>
-                    I'm a Computer Science student at the University of Calgary with experience in software development, 
-                    research, and teaching. I'm open to new software engineering or research opportunities.
-                    If you think I am a good fit, please <a href="#contact">contact</a> me.
-                </p>
-                <br>
-                <div id="data">
-                    <h2>FULLNAME:</h2>
-                    <h3>Stepan Susorov</h3>
-                    <h2>PHONE:</h2>
-                    <h3>587-969-4780</h3>
-                    <h2>EMAIL:</h2>
-                    <h3>stepan.susorov@gmail.com</h3>
-                </div>
-            </div> <!-- Profile block ends here -->
-            <!-- Skills block starts here -->
-            <div id="skills" class="grid-card" data-aos="zoom-in">
-                <h1>Skills</h1>
-                <p>
-                    I am a cell-like independent teamworker,
-                    strong in communication and adaptability.
-                    Below is the list of my technical skills:
-                </p>
-                <br>
-                <ul>
-                    <li><span><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/python.svg" alt="Python"><h2>Python</h2></span></li>
-                    <li><span><img src="/icons/java.svg" alt="Java" class="java-icon"><h2>Java</h2></span></li>
-                    <li><span><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/cplusplus.svg" alt="C++"><h2>C++</h2></span></li>
-                    <li><span><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/html5.svg" alt="HTML/CSS"><h2>HTML/CSS</h2></span></li>
-                    <li><span><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/javascript.svg" alt="JavaScript"><h2>JavaScript</h2></span></li>
-                    <li><span><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/typescript.svg" alt="TypeScript"><h2>TypeScript</h2></span></li>
-                    <li><span><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/react.svg" alt="React"><h2>React</h2></span></li>
-                    <li><span><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/nextdotjs.svg" alt="Next.js"><h2>Next.js</h2></span></li>
-                    <li><span><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/django.svg" alt="Django"><h2>Django</h2></span></li>
-                    <li><span><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/postgresql.svg" alt="SQL"><h2>SQL</h2></span></li>
-                </ul>
-            </div> <!-- Skills block ends here -->
-            <!-- Education block starts here -->
-            <div id="about-education" class="grid-card" data-aos="zoom-in">
-                <img src="/icons/uofc.png">
-                <h1>University of Calgary</h1>
-                <h4>Calgary, Canada</h4>
-                <div>
-                    <h3>Degree: Bachelor of Science, Computer Science</h3>
-                    <h3>Expected Graduation: May 2026</h3>
-                    <br>
-                    <h2>Awards & Programs:</h2>
+        <!-- Background -->
+        <section id="about" class="wrap">
+            <h2 class="section-title">Background</h2>
+            <div class="about-grid">
+                <article class="card glass about-me">
+                    <h3>About me</h3>
+                    <p class="lead">I'm a Computer Science student at the University of Calgary with experience in software development, research and teaching.</p>
+                    <p>I've interned as a Software Development Engineer at Amazon Web Services, taught coding at Code Ninjas, and conducted research at the University of Calgary. I enjoy building web applications and working with modern technologies.</p>
+                    <p>I'm open to new software engineering or research opportunities. If you think I'm a good fit, please <a href="#contact">contact me</a>.</p>
+                </article>
+
+                <article class="card glass education">
+                    <img class="crest" src="/icons/uofc.png" alt="" width="420" height="424">
+                    <h3>University of Calgary</h3>
+                    <p>Bachelor of Science, Computer Science<br>Expected graduation: May 2026</p>
+                    <h4>Awards and programs</h4>
                     <ul>
                         <li>President's Admission Scholarship</li>
                         <li>Science Internship Program</li>
                     </ul>
-                    <br>
-                    <h2>Relevant Coursework:</h2>
+                    <h4>Relevant coursework</h4>
                     <ul>
-                        <li>Data Structures & Algorithms</li>
+                        <li>Data Structures &amp; Algorithms</li>
                         <li>Database Management</li>
                         <li>Web-based Systems</li>
                     </ul>
-                </div>
-            </div> <!-- Education block ends here -->
-        </div>
-    </section> <!-- About section ends here -->
+                </article>
 
-    <!-- c. Experience section begins here -->
-    <section id="experience">
-        <div id="about-header">Experience</div>
-        <div id="experience-timeline" data-aos="zoom-in">
-            <div class="timeline-item">
-                <div class="timeline-marker"></div>
-                <div class="timeline-content">
-                    <div class="timeline-date">May 2025 – July 2025</div>
-                    <h1>Software Development Engineer Intern</h1>
-                    <h2>Amazon Web Services</h2>
-                    <ul>
-                        <li>Designing and implementing the EBS Task Attach with Encryption Context feature for Amazon ECS, introducing additional per-task EBS encryption and strengthening data-at-rest protection for sensitive workloads</li>
-                        <li>Redesigning the volume-attach asynchronous workflow, streamlining task launches while minimizing encryption overhead for data-intensive applications</li>
-                        <li>Developing comprehensive unit and integration test suites, safeguarding release quality and enabling seamless production rollouts; authoring design documentation vetted by senior engineers</li>
-                    </ul>
-                </div>
+                <article class="card glass skills">
+                    <h3>Skills</h3>
+                    <div class="skill-groups">
+                        <div>
+                            <h4>Languages</h4>
+                            <ul class="skill-list">
+                                <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/python.svg" alt="">Python</li>
+                                <li><img src="/icons/java.svg" alt="">Java</li>
+                                <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/cplusplus.svg" alt="">C++</li>
+                                <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/javascript.svg" alt="">JavaScript</li>
+                                <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/typescript.svg" alt="">TypeScript</li>
+                                <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/postgresql.svg" alt="">SQL</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>Web</h4>
+                            <ul class="skill-list">
+                                <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/react.svg" alt="">React</li>
+                                <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/nextdotjs.svg" alt="">Next.js</li>
+                                <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/django.svg" alt="">Django</li>
+                                <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/html5.svg" alt="">HTML/CSS</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
             </div>
-            <div class="timeline-item">
-                <div class="timeline-marker"></div>
-                <div class="timeline-content">
-                    <div class="timeline-date">July 2024 – April 2025</div>
-                    <h1>Coding Instructor</h1>
-                    <h2>Code Ninjas</h2>
-                    <ul>
-                        <li>Taught game development using Unity and C# to students ages 7-14, guiding them through the creation of 2D and 3D games while developing their programming and design skills</li>
-                        <li>Mentored students in building complex Unity projects, including physics-based simulations, character controllers, and AI behaviors, ensuring understanding of core game development principles</li>
-                        <li>Provided one-on-one guidance in debugging and optimizing C# scripts, improving student project performance by 25% and fostering confidence in troubleshooting</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="timeline-item">
-                <div class="timeline-marker"></div>
-                <div class="timeline-content">
-                    <div class="timeline-date">March 2024 – December 2025</div>
-                    <h1>Research Intern</h1>
-                    <h2>University of Calgary</h2>
-                    <ul>
-                        <li>Developed an AI-powered health application that personalized recommendations of health-related papers to users, leveraging a fine-tuned LLaMA 3 open-source model to tailor suggestions based on user backgrounds</li>
-                        <li>Implemented advanced Item-based Collaborative Filtering, using SciBERT language model to analyze and compute similarity between academic papers, improving recommendation relevance by 35%</li>
-                        <li>Automated CI/CD pipelines using GitHub Actions to maintain synchronization of production code with the main branch, reducing integration errors and improving deployment efficiency</li>
-                        <li>Designed and developed an intuitive user interface, ensuring seamless navigation and user experience across various devices, enhancing accessibility for non-technical users</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="timeline-item">
-                <div class="timeline-marker"></div>
-                <div class="timeline-content">
-                    <div class="timeline-date">January 2024 – June 2024</div>
-                    <h1>Research Assistant</h1>
-                    <h2>University of Calgary</h2>
-                    <ul>
-                        <li>Developed a cutting-edge mental health mobile application using JavaScript and React Native, improving user engagement by 30% and enhancing mental health tracking accuracy through innovative design and functionality</li>
-                        <li>Created and optimized a comprehensive project documentation system, reducing documentation errors by 40% and improving project workflow efficiency across team members</li>
-                        <li>Co-authored and contributed to the preparation of a research manuscript, increasing citation rates by 15%. Prepared written proposals that resulted in extended research project funding</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section> <!-- Experience section ends here -->
+        </section>
 
-    <!-- d. Projects section begins here -->
-    <section id="projects">
-        <div id="about-header">Projects</div>
-        <div id="projects-grid" data-aos="zoom-in">
-            <div class="project-card">
-                <h1>For Your Research</h1>
-                <div class="project-date">October 2023 – April 2024</div>
-                <div class="project-tech">TypeScript, React, Python, Django</div>
-                <p>
-                    Collaborated with a cross-functional team of nine, including a Project Manager, Business Strategists, Frontend Developers, Backend Developers and a UI/UX designer. Created an MVP of a research automation tool that helps scholars to iterate through literature review at a faster pace. Implemented session-based authentication using Django REST Framework.
-                </p>
+        <!-- Experience -->
+        <section id="experience" class="wrap">
+            <h2 class="section-title">Experience</h2>
+            <ol id="timeline">
+                <li class="job">
+                    <p class="job-date">May 2025 – July 2025</p>
+                    <article class="card glass">
+                        <h3>Software Development Engineer Intern</h3>
+                        <p class="job-company">Amazon Web Services</p>
+                        <ul>
+                            <li>Designed and implemented the EBS Task Attach with Encryption Context feature for Amazon ECS, adding per-task EBS encryption and stronger data-at-rest protection for sensitive workloads.</li>
+                            <li>Redesigned the asynchronous volume-attach workflow to streamline task launches and minimize encryption overhead for data-intensive applications.</li>
+                            <li>Built unit and integration test suites to support production rollouts, and wrote design documentation vetted by senior engineers.</li>
+                        </ul>
+                        <p class="tags"><span>Amazon ECS</span><span>Amazon EBS</span><span>Encryption</span></p>
+                    </article>
+                </li>
+                <li class="job">
+                    <p class="job-date">July 2024 – April 2025</p>
+                    <article class="card glass">
+                        <h3>Coding Instructor</h3>
+                        <p class="job-company">Code Ninjas</p>
+                        <ul>
+                            <li>Taught game development in Unity and C# to students ages 7–14, guiding them through building 2D and 3D games.</li>
+                            <li>Mentored students on complex Unity projects, including physics-based simulations, character controllers and AI behaviors.</li>
+                            <li>Gave one-on-one guidance in debugging and optimizing C# scripts, improving student project performance by 25%.</li>
+                        </ul>
+                        <p class="tags"><span>Unity</span><span>C#</span></p>
+                    </article>
+                </li>
+                <li class="job">
+                    <p class="job-date">March 2024 – December 2025</p>
+                    <article class="card glass">
+                        <h3>Research Intern</h3>
+                        <p class="job-company">University of Calgary</p>
+                        <ul>
+                            <li>Developed an AI-powered health application that recommends health-related papers, using a fine-tuned LLaMA 3 model to tailor suggestions to each user's background.</li>
+                            <li>Implemented item-based collaborative filtering with SciBERT to compute similarity between academic papers, improving recommendation relevance by 35%.</li>
+                            <li>Automated CI/CD pipelines with GitHub Actions to keep production in sync with the main branch.</li>
+                            <li>Designed and built an interface that works across devices and is accessible to non-technical users.</li>
+                        </ul>
+                        <p class="tags"><span>LLaMA 3</span><span>SciBERT</span><span>GitHub Actions</span></p>
+                    </article>
+                </li>
+                <li class="job">
+                    <p class="job-date">January 2024 – June 2024</p>
+                    <article class="card glass">
+                        <h3>Research Assistant</h3>
+                        <p class="job-company">University of Calgary</p>
+                        <ul>
+                            <li>Developed a mental health mobile application in JavaScript and React Native, improving user engagement by 30% and the accuracy of mental health tracking.</li>
+                            <li>Created a project documentation system that reduced documentation errors by 40%.</li>
+                            <li>Co-authored a research manuscript, increasing citation rates by 15%, and prepared written proposals that resulted in extended project funding.</li>
+                        </ul>
+                        <p class="tags"><span>React Native</span><span>JavaScript</span></p>
+                    </article>
+                </li>
+            </ol>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="wrap">
+            <h2 class="section-title">Projects</h2>
+
+            <article class="card glass project project-demo">
+                <div>
+                    <h3>Pathfinding Algorithms Visualizer</h3>
+                    <p class="project-date">August 2023 – September 2023</p>
+                    <p>Search algorithms implemented in JavaScript on a two-dimensional grid, with React state driving the animation of the search and the shortest path. Hosted on GitHub Pages.</p>
+                    <p class="tags"><span>JavaScript</span><span>React</span><span>HTML</span><span>CSS</span></p>
+                </div>
+                <div id="pathfinder">
+                    <canvas id="pf-canvas" role="img" aria-label="Grid showing a path search from a start cell to a goal cell"></canvas>
+                    <div class="pf-controls">
+                        <fieldset>
+                            <legend class="sr-only">Algorithm</legend>
+                            <label><input type="radio" name="algo" value="astar" checked><span>A*</span></label>
+                            <label><input type="radio" name="algo" value="dijkstra"><span>Dijkstra</span></label>
+                            <label><input type="radio" name="algo" value="bfs"><span>BFS</span></label>
+                            <label><input type="radio" name="algo" value="dfs"><span>DFS</span></label>
+                        </fieldset>
+                        <button type="button" class="pf-button" id="pf-shuffle">New walls</button>
+                        <button type="button" class="pf-button" id="pf-clear">Clear</button>
+                    </div>
+                    <p id="pf-status" role="status">Click or drag on the grid to draw walls.</p>
+                </div>
+            </article>
+
+            <article class="card glass project project-research">
+                <div>
+                    <h3>For Your Research</h3>
+                    <p class="project-date">October 2023 – April 2024</p>
+                    <p class="tags"><span>TypeScript</span><span>React</span><span>Python</span><span>Django</span></p>
+                </div>
+                <div>
+                    <p>An MVP of a research automation tool that helps scholars iterate through literature review at a faster pace. I implemented session-based authentication using Django REST Framework.</p>
+                    <p>Built with a cross-functional team of nine, including a project manager, business strategists, frontend and backend developers, and a UI/UX designer.</p>
+                </div>
+            </article>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="wrap">
+            <div class="card glass contact-card">
+                <div>
+                    <h2 class="section-title">I'd love to connect with you.</h2>
+                    <p class="lead">Let me get to know more about you.</p>
+                    <div class="contact-email">
+                        <a class="button button-primary" href="mailto:stepan.susorov@gmail.com">stepan.susorov@gmail.com</a>
+                        <button class="button button-quiet" type="button" id="copy-email">Copy email</button>
+                    </div>
+                </div>
+                <dl>
+                    <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/stepan-susorov/">stepan-susorov</a></dd></div>
+                    <div><dt>GitHub</dt><dd><a href="https://github.com/Ba6ySHark">Ba6ySHark</a></dd></div>
+                    <div><dt>Phone</dt><dd><a href="tel:+15879694780">587-969-4780</a></dd></div>
+                    <div><dt>Location</dt><dd>Calgary, AB, Canada</dd></div>
+                </dl>
             </div>
-            <div class="project-card">
-                <h1>Pathfinding Algorithms Visualizer</h1>
-                <div class="project-date">August 2023 – September 2023</div>
-                <div class="project-tech">HTML, CSS, JavaScript, React</div>
-                <p>
-                    Used JavaScript to implement search algorithms (ex. BFS, DFS, Dijkstra and A*) on a 2-dimensional grid. Managed states in React to animate the search process and shortest path. Hosted this project using GitHub Pages, making it accessible to everyone on the Internet.
-                </p>
-            </div>
-        </div>
-    </section> <!-- Projects section ends here -->
+        </section>
+    </main>
 
-    <!-- e. Contacts section begins here -->
-    <section id="contact">
-        <div id="about-header">Contact Me</div>
-        <div id="contact-info" data-aos="slide-up">
-            <h1>I'd Love To Connect With You.</h1>
-            <h2>Let me get to know more about you.</h2>
-            <ul id="info-list">
-                <li><div id="info-piece">
-                    <img src="/icons/telegram.svg">
-                    <h1>Where to find me</h1>
-                    <p>
-                        856 Campus PI NW<br>
-                        Calgary, Canada<br>
-                        AB T2N 4V8
-                    </p>
-                </div></li>
-                <li><div id="info-piece">
-                    <img src="/icons/gmail.svg">
-                    <h1>Email me</h1>
-                    <p>stepan.susorov@gmail.com<br><br><br></p>
-                </div></li>
-                <li><div id="info-piece">
-                    <img src="/icons/linkedin.svg">
-                    <h1>Let's connect</h1>
-                    <p><a href="https://www.linkedin.com/in/stepan-susorov/">LinkedIn Profile<br><br><br></a></p>
-                </div></li>
-            </ul>
-        </div>
-    </section> <!-- Contacts section ends here -->
+    <footer class="wrap">
+        <p>© <span id="year">2026</span> Designed and built by Stepan Susorov</p>
+        <a href="#home">Back to top</a>
+    </footer>
 
-    <!-- Footer begins here -->
-    <footer id="bottom">
-        <h1>© Designed and edited by Stepan Susorov in 2025</h1>
-    </footer> <!-- Footer ends here -->
-
-    <!-- JavaScript files -->
     <script src="particles.js"></script>
     <script src="app.js"></script>
-    <script src="stickynavbar.js"></script>
-    <script src="current.js"></script>
-    <script src="nav.js"></script>
-    <script src="grid-layout.js"></script>
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script>
-        AOS.init();
-    </script>
-    <script>
-        // Timeline marker glow effect on scroll
-        document.addEventListener('DOMContentLoaded', function() {
-            const timelineItems = document.querySelectorAll('.timeline-item');
-            const markers = document.querySelectorAll('.timeline-marker');
-            
-            // Use Intersection Observer to detect which item is in view
-            const observerOptions = {
-                root: null,
-                rootMargin: '-20% 0px -20% 0px',
-                threshold: 0.5
-            };
-            
-            const observer = new IntersectionObserver(function(entries) {
-                entries.forEach(entry => {
-                    const marker = entry.target.querySelector('.timeline-marker');
-                    if (entry.isIntersecting) {
-                        // Remove active class from all markers
-                        markers.forEach(m => m.classList.remove('active'));
-                        // Add active class to current marker
-                        if (marker) {
-                            marker.classList.add('active');
-                        }
-                    }
-                });
-            }, observerOptions);
-            
-            // Observe each timeline item
-            timelineItems.forEach(item => {
-                observer.observe(item);
-            });
-        });
-        
-        // Scroll through the background image as user scrolls
-        const parallaxBackground = document.getElementById('parallax-background');
-        if (parallaxBackground) {
-            const img = new Image();
-            img.src = '/images/background.jpg';
-            
-            img.onload = function() {
-                // Calculate how much of the image we can scroll through
-                // The image is scaled to cover viewport, so we calculate the actual image height
-                const viewportWidth = window.innerWidth;
-                const viewportHeight = window.innerHeight;
-                const imgAspectRatio = img.width / img.height;
-                const viewportAspectRatio = viewportWidth / viewportHeight;
-                
-                let imageDisplayHeight, imageDisplayWidth;
-                if (imgAspectRatio > viewportAspectRatio) {
-                    // Image is wider - it will be scaled to fit height
-                    imageDisplayHeight = viewportHeight;
-                    imageDisplayWidth = viewportHeight * imgAspectRatio;
-                } else {
-                    // Image is taller - it will be scaled to fit width
-                    imageDisplayWidth = viewportWidth;
-                    imageDisplayHeight = viewportWidth / imgAspectRatio;
-                }
-                
-                // How much we can scroll through (difference between image height and viewport)
-                const maxScrollDistance = Math.max(0, imageDisplayHeight - viewportHeight);
-                
-                function updateBackgroundPosition() {
-                    const scrolled = window.pageYOffset;
-                    const documentHeight = Math.max(
-                        document.documentElement.scrollHeight - window.innerHeight,
-                        1
-                    );
-                    const scrollProgress = Math.min(scrolled / documentHeight, 1);
-                    
-                    // Scroll through the background image proportionally
-                    const backgroundY = scrollProgress * maxScrollDistance;
-                    parallaxBackground.style.backgroundPosition = `center ${-backgroundY}px`;
-                }
-                
-                let ticking = false;
-                function requestTick() {
-                    if (!ticking) {
-                        window.requestAnimationFrame(() => {
-                            updateBackgroundPosition();
-                            ticking = false;
-                        });
-                        ticking = true;
-                    }
-                }
-                
-                window.addEventListener('scroll', requestTick);
-                window.addEventListener('resize', () => {
-                    // Recalculate on resize
-                    const viewportWidth = window.innerWidth;
-                    const viewportHeight = window.innerHeight;
-                    const imgAspectRatio = img.width / img.height;
-                    const viewportAspectRatio = viewportWidth / viewportHeight;
-                    
-                    let imageDisplayHeight;
-                    if (imgAspectRatio > viewportAspectRatio) {
-                        imageDisplayHeight = viewportHeight;
-                    } else {
-                        imageDisplayHeight = viewportWidth / imgAspectRatio;
-                    }
-                    
-                    const maxScrollDistance = Math.max(0, imageDisplayHeight - viewportHeight);
-                    updateBackgroundPosition();
-                });
-                updateBackgroundPosition();
-            };
-        }
-    </script>
+    <script src="glass.js"></script>
+    <script src="pathfinder.js"></script>
+    <script src="site.js"></script>
 </body>
 
 </html>
