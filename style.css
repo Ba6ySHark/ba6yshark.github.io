@@ -322,7 +322,7 @@ main > #about, main > #experience, main > #projects { padding-bottom: 0; }
 .skill-list img { width: 1.25rem; height: 1.25rem; filter: brightness(0) invert(1); }
 
 /* -- Experience -- */
-#timeline { position: relative; display: grid; gap: 1.5rem; --rail: 13.5rem; }
+#timeline { position: relative; display: grid; gap: 1.5rem; --rail: 14.5rem; }
 
 /* The rail fills with sunlight as you read down it */
 #timeline::before, #timeline::after {
@@ -382,6 +382,8 @@ main > #about, main > #experience, main > #projects { padding-bottom: 0; }
     background: var(--ice);
 }
 
+.job-dates span { display: block; white-space: nowrap; }
+.job-note { margin: 0.9rem 0 1.1rem; }
 .job-more { display: none; }
 
 /* -- Projects -- */
@@ -590,6 +592,8 @@ footer a:hover { color: var(--sun); }
     #timeline::before, #timeline::after, .job::before { display: none; }
     .job { padding: 0; }
     .job .card { padding-top: 3rem; }
+    .job-dates + .card { padding-top: 4.4rem; }
+    .job-note { margin: 0.6rem 0 0.9rem; }
     .job-date {
         position: absolute;
         top: 1.25rem;
